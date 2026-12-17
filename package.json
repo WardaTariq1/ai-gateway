@@ -1,0 +1,15 @@
+{
+  "name": "ai-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "test": "node --test",
+    "check": "node --check src/server.mjs && node --check src/domain.mjs",
+    "start:ts": "node --env-file-if-exists=.env src/gateway.ts"
+  }
+}
